@@ -1,0 +1,13 @@
+{
+  "topic": "Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-06T11:02:24.475491+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
