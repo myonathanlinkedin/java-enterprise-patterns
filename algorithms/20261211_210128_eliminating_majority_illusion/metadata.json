@@ -1,0 +1,13 @@
+{
+  "topic": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-11T21:01:28.451676+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
