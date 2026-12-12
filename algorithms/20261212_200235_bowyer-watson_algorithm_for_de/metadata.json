@@ -1,0 +1,13 @@
+{
+  "topic": "Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-12T20:02:35.437524+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
