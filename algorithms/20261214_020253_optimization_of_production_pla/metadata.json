@@ -1,0 +1,12 @@
+{
+  "topic": "Optimization of production planning using integer linear programming method (case study)",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-14T02:02:53.945776+00:00",
+  "source_file": "main.java",
+  "files": [
+    "core.java",
+    "main.java"
+  ]
+}
