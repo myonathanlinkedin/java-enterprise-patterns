@@ -1,0 +1,13 @@
+{
+  "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-15T08:02:50.357090+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
