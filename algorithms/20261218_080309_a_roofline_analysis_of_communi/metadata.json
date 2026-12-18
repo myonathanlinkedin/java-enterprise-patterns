@@ -1,0 +1,13 @@
+{
+  "topic": "A Roofline Analysis of Communication in Distributed LLM Inference",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-18T08:03:09.454899+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
