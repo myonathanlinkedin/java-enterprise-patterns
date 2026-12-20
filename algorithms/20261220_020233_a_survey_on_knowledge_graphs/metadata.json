@@ -1,0 +1,13 @@
+{
+  "topic": "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-20T02:02:33.004496+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
