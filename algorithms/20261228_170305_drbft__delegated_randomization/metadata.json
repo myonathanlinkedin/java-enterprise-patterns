@@ -1,0 +1,12 @@
+{
+  "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-28T17:03:05.463739+00:00",
+  "source_file": "main.java",
+  "files": [
+    "core.java",
+    "main.java"
+  ]
+}
