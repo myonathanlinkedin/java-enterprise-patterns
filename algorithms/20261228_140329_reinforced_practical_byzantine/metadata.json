@@ -1,0 +1,13 @@
+{
+  "topic": "Reinforced practical Byzantine fault tolerance consensus protocol for cyber physical systems",
+  "language": "Java",
+  "extension": ".java",
+  "category": "java",
+  "timestamp_utc": "2026-12-28T14:03:29.714240+00:00",
+  "source_file": "main.java",
+  "files": [
+    "types.java",
+    "engine.java",
+    "main.java"
+  ]
+}
